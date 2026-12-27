@@ -118,6 +118,8 @@ def parse_tagged(text: str, fallback_title: str) -> tuple[str, dict, list[dict]]
 
     for ln in lines:
         if not ln.strip():
+            if secs:
+                secs[-1]["raw"].append("")  # 古诗词：保留空行分段（诗行/诗题分开）
             continue
         m = RE_TAG.match(ln)
         if m:
