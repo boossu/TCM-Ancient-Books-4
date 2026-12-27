@@ -1,0 +1,522 @@
+[
+ {
+  "file": "000-诗经.txt",
+  "title": "诗经",
+  "collection": "诗经",
+  "dynasty": "先秦",
+  "poems": 305,
+  "chars": 38251,
+  "authors": 1,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "001-楚辞.txt",
+  "title": "楚辞",
+  "collection": "楚辞",
+  "dynasty": "战国",
+  "poems": 65,
+  "chars": 31764,
+  "authors": 10,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "002-全唐诗卷1.txt",
+  "title": "全唐诗卷1",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 144400,
+  "authors": 306,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "003-全唐诗卷2.txt",
+  "title": "全唐诗卷2",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 139424,
+  "authors": 189,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "004-全唐诗卷3.txt",
+  "title": "全唐诗卷3",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 159631,
+  "authors": 219,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "005-全唐诗卷4.txt",
+  "title": "全唐诗卷4",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 153044,
+  "authors": 43,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "006-全唐诗卷5.txt",
+  "title": "全唐诗卷5",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 173851,
+  "authors": 16,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "007-全唐诗卷6.txt",
+  "title": "全唐诗卷6",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 181456,
+  "authors": 62,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "008-全唐诗卷7.txt",
+  "title": "全唐诗卷7",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 138927,
+  "authors": 80,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "009-全唐诗卷8.txt",
+  "title": "全唐诗卷8",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 131762,
+  "authors": 84,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "010-全唐诗卷9.txt",
+  "title": "全唐诗卷9",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 142299,
+  "authors": 120,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "011-全唐诗卷10.txt",
+  "title": "全唐诗卷10",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 165563,
+  "authors": 48,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "012-全唐诗卷11.txt",
+  "title": "全唐诗卷11",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 182786,
+  "authors": 7,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "013-全唐诗卷12.txt",
+  "title": "全唐诗卷12",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 175188,
+  "authors": 1,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "014-全唐诗卷13.txt",
+  "title": "全唐诗卷13",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 145649,
+  "authors": 120,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "015-全唐诗卷14.txt",
+  "title": "全唐诗卷14",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 118199,
+  "authors": 81,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "016-全唐诗卷15.txt",
+  "title": "全唐诗卷15",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 132249,
+  "authors": 42,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "017-全唐诗卷16.txt",
+  "title": "全唐诗卷16",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 125758,
+  "authors": 110,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "018-全唐诗卷17.txt",
+  "title": "全唐诗卷17",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 138124,
+  "authors": 65,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "019-全唐诗卷18.txt",
+  "title": "全唐诗卷18",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 128336,
+  "authors": 20,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "020-全唐诗卷19.txt",
+  "title": "全唐诗卷19",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 120617,
+  "authors": 33,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "021-全唐诗卷20.txt",
+  "title": "全唐诗卷20",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 128417,
+  "authors": 35,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "022-全唐诗卷21.txt",
+  "title": "全唐诗卷21",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 112524,
+  "authors": 140,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "023-全唐诗卷22.txt",
+  "title": "全唐诗卷22",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 132521,
+  "authors": 597,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "024-全唐诗卷23.txt",
+  "title": "全唐诗卷23",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 134275,
+  "authors": 131,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "025-全唐诗卷24.txt",
+  "title": "全唐诗卷24",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 125717,
+  "authors": 216,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "026-全唐诗卷25.txt",
+  "title": "全唐诗卷25",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 104090,
+  "authors": 376,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "027-全唐诗卷26.txt",
+  "title": "全唐诗卷26",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 227685,
+  "authors": 605,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "028-全唐诗卷27.txt",
+  "title": "全唐诗卷27",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 195571,
+  "authors": 552,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "029-全唐诗卷28.txt",
+  "title": "全唐诗卷28",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 2000,
+  "chars": 167300,
+  "authors": 398,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "030-全唐诗卷29.txt",
+  "title": "全唐诗卷29",
+  "collection": "全唐诗",
+  "dynasty": "唐",
+  "poems": 1607,
+  "chars": 122297,
+  "authors": 175,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "031-全宋词卷1.txt",
+  "title": "全宋词卷1",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 153647,
+  "authors": 130,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "032-全宋词卷2.txt",
+  "title": "全宋词卷2",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 164612,
+  "authors": 138,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "033-全宋词卷3.txt",
+  "title": "全宋词卷3",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 157648,
+  "authors": 89,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "034-全宋词卷4.txt",
+  "title": "全宋词卷4",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 164511,
+  "authors": 163,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "035-全宋词卷5.txt",
+  "title": "全宋词卷5",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 160175,
+  "authors": 89,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "036-全宋词卷6.txt",
+  "title": "全宋词卷6",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 167316,
+  "authors": 62,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "037-全宋词卷7.txt",
+  "title": "全宋词卷7",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 178058,
+  "authors": 121,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "038-全宋词卷8.txt",
+  "title": "全宋词卷8",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 219393,
+  "authors": 158,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "039-全宋词卷9.txt",
+  "title": "全宋词卷9",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 204213,
+  "authors": 232,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "040-全宋词卷10.txt",
+  "title": "全宋词卷10",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 2000,
+  "chars": 171497,
+  "authors": 243,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "041-全宋词卷11.txt",
+  "title": "全宋词卷11",
+  "collection": "全宋词",
+  "dynasty": "宋",
+  "poems": 1050,
+  "chars": 96572,
+  "authors": 161,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "042-花间集.txt",
+  "title": "花间集",
+  "collection": "花间集",
+  "dynasty": "五代",
+  "poems": 497,
+  "chars": 31335,
+  "authors": 18,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "043-南唐二主词.txt",
+  "title": "南唐二主词",
+  "collection": "南唐二主词",
+  "dynasty": "五代",
+  "poems": 45,
+  "chars": 2927,
+  "authors": 2,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "044-元曲卷1.txt",
+  "title": "元曲卷1",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 2000,
+  "chars": 215231,
+  "authors": 48,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "045-元曲卷2.txt",
+  "title": "元曲卷2",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 2000,
+  "chars": 190987,
+  "authors": 48,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "046-元曲卷3.txt",
+  "title": "元曲卷3",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 2000,
+  "chars": 201383,
+  "authors": 68,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "047-元曲卷4.txt",
+  "title": "元曲卷4",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 2000,
+  "chars": 234336,
+  "authors": 62,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "048-元曲卷5.txt",
+  "title": "元曲卷5",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 2000,
+  "chars": 208678,
+  "authors": 53,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "049-元曲卷6.txt",
+  "title": "元曲卷6",
+  "collection": "元曲",
+  "dynasty": "元",
+  "poems": 1057,
+  "chars": 108665,
+  "authors": 18,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "050-纳兰性德词集.txt",
+  "title": "纳兰性德词集",
+  "collection": "纳兰性德词集",
+  "dynasty": "清",
+  "poems": 258,
+  "chars": 17243,
+  "authors": 1,
+  "source": "chinese-poetry"
+ },
+ {
+  "file": "051-曹操诗集.txt",
+  "title": "曹操诗集",
+  "collection": "曹操诗集",
+  "dynasty": "汉",
+  "poems": 26,
+  "chars": 3556,
+  "authors": 1,
+  "source": "chinese-poetry"
+ }
+]
